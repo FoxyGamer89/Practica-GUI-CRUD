@@ -1,0 +1,21 @@
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.vcxproj.AssemblyReference.cache
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Base.resources
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Boleto.resources
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Inicio.resources
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Login.resources
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.seleccion.resources
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.vcxproj.GenerateResource.cache
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.MenuDatos.resources
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.OpcionesAdmin.resources
+C:\Users\ffeli\source\repos\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.RevisarBoletos.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.vcxproj.AssemblyReference.cache
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Base.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Boleto.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Inicio.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Login.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.MenuDatos.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.OpcionesAdmin.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.Plan de trabajo.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.RevisarBoletos.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.seleccion.resources
+C:\Users\ffeli\Desktop\ZoologicomenuCorregido\ZoologicomenuCorregido\x64\Debug\ZoologicomenuCorregido.vcxproj.GenerateResource.cache
